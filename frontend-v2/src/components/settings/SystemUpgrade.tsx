@@ -615,7 +615,7 @@ export default function SystemUpgrade() {
                   )}
                   {deploymentMode !== 'local' && (
                     <p className="text-xs mt-1 text-warning/80">
-                      You can still upgrade from a shell: <code>cd ~/git/bnkscope && git pull && ./bnkscope up</code>
+                      You can still upgrade from a shell: <code>cd ~/work/bnkscope && git pull && ./bnkscope up</code>
                     </p>
                   )}
                 </div>
@@ -800,7 +800,7 @@ export default function SystemUpgrade() {
 
                   <p className="text-sm">
                     Check the upgrade output below for details. You can also upgrade via SSH:
-                    {' '}<code className="px-1 py-0.5 rounded bg-muted text-xs">cd ~/git/bnkscope && git pull && ./bnkscope up</code>
+                    {' '}<code className="px-1 py-0.5 rounded bg-muted text-xs">cd ~/work/bnkscope && git pull && ./bnkscope up</code>
                   </p>
                 </div>
               </AlertDescription>

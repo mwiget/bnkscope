@@ -36,7 +36,7 @@ These are copies. When tmmscope's change, re-copy them rather than editing here,
 so the two do not drift:
 
 ```sh
-cp ~/git/tmmscope/internal/assets/files/grafana/dashboards/*.json telemetry/grafana/dashboards/
+cp ~/work/tmmscope/internal/assets/files/grafana/dashboards/*.json telemetry/grafana/dashboards/
 ```
 
 The exporter that fills these dashboards is vendored too, in

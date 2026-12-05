@@ -208,7 +208,7 @@ If Docker is unresponsive even after freeing disk:
 sudo systemctl restart docker
 
 # Then restart containers
-cd ~/git/bnkscope
+cd ~/work/bnkscope
 docker compose up -d
 ```
 
